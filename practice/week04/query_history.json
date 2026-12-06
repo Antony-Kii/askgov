@@ -1,0 +1,26 @@
+[
+    {
+        "timestamp": "2026-12-05T19:33:01",
+        "query": "SELECT * FROM Artist LIMIT 5;",
+        "status": "success",
+        "message": "5 rows returned."
+    },
+    {
+        "timestamp": "2026-12-05T19:33:21",
+        "query": "SELECT * FROM EmployeesFake;",
+        "status": "error",
+        "message": "no such table: EmployeesFake"
+    },
+    {
+        "timestamp": "2026-12-05T19:33:34",
+        "query": "SELEC * FROM Artist;",
+        "status": "error",
+        "message": "near \"SELEC\": syntax error"
+    },
+    {
+        "timestamp": "2026-12-05T19:33:53",
+        "query": "SELECT COUNT(*) FROM Artist;",
+        "status": "success",
+        "message": "1 rows returned."
+    }
+]

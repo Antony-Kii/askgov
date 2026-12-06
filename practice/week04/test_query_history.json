@@ -1,0 +1,14 @@
+[
+    {
+        "timestamp": "2026-12-05T19:13:27",
+        "query": "SELECT * FROM Artist LIMIT 5;",
+        "status": "success",
+        "message": "Test record: 5 rows returned."
+    },
+    {
+        "timestamp": "2026-12-05T19:15:18",
+        "query": "SELECT * FROM Artist LIMIT 5;",
+        "status": "success",
+        "message": "Test record: 5 rows returned."
+    }
+]

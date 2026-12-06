@@ -53,3 +53,49 @@ Features:
 **Database source:** https://github.com/lerocha/chinook-database
 
 **Setup:** Download the Chinook SQLite database and update the `database_path` variable in `askdata_analysis.py` to match its location on your computer.
+## Week 4 — File Handling, Reliability and Model Fundamentals
+
+### Learning accomplishments
+
+- Python file handling: reading, writing and appending.
+- Exception handling using try, except, else and finally.
+- JSON and CSV data processing.
+- Reusable Python modules and functions.
+- SQLite database exception handling.
+- Persistent SQL query history with timestamps.
+- Statistical language modeling and weighted random sampling.
+
+### AskData Version 4
+
+Implemented a command-line SQL query runner with:
+
+- SQLite database connectivity.
+- Read-only database connection.
+- Persistent JSON query history.
+- Query execution timestamps.
+- Successful and unsuccessful query logging.
+- Graceful SQL error handling.
+
+### Testing results
+
+- Successful SQL queries: 2
+- Handled SQL errors: 2
+- Saved query records: 4
+- Application crashes during testing: 0
+
+### Home Model Lab A
+
+Built a character-level unigram language model using Python.
+
+Training and generation experiments:
+
+| Training data | Output length | Result |
+|---|---:|---|
+| Hello World | 50 | Generated text using learned character probabilities |
+| aaaaab | 100 | Learned probabilities of 83.33% for a and 16.67% for b |
+
+The model demonstrates statistical learning, probability distributions and weighted sampling. It does not use neural networks or contextual language understanding.
+
+### Next milestone
+
+Week 5 — Object-Oriented Programming, type hints, Python packages and AskData QueryRunner architecture.
