@@ -140,6 +140,10 @@ venv.bak/
 .spyderproject
 .spyproject
 
+# Generated AskGov database
+/data/askgov.sqlite
+/data/askgov.sqlite-*
+
 # Rope project settings
 .ropeproject
 

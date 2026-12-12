@@ -38,3 +38,18 @@ Sensitive HR operations require authorization and supervisor approval.
 
 Model-generated SQL is restricted to approved non-PII analytics.
 
+## Local Setup
+
+Development environment: MacBook Pro M5 Pro,
+64 GB unified memory, 4 TB SSD, Python 3.14.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e .
+python scripts/build_database.py
+python scripts/verify_database.py
+```
+
+The local development database uses synthetic
+ServiceNow-style records.

@@ -115,4 +115,26 @@ The model demonstrates statistical learning, probability distributions and weigh
 - Updated product documentation.
 - Established engineering and security rules in AGENTS.md.
 - Separated learning documentation from the product README.
+## Week 5 — Software Engineering Foundations
+
+- Migrated the repository to AskGov.
+- Implemented Python classes and typed methods.
+- Created an installable Python package.
+- Implemented Pydantic v2 data validation.
+- Refactored JSON and CSV importers.
+- Implemented a typed QueryRunner.
+- Added SQLGlot statement validation.
+- Enforced SQLite table and column restrictions.
+- Created four synthetic ServiceNow-style tables.
+- Generated 34 synthetic enterprise records.
+- Passed 22 functionality and security tests.
+
+### Security Boundary
+
+SQLite uses a read-only database connection,
+SQLGlot validation and an SQLite authorizer.
+
+SQLite does not provide a dedicated database user.
+Production database roles, identity-based access
+and resource limits remain future requirements.
 
