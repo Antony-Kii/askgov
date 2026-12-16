@@ -29,4 +29,3 @@ addopts = "-ra"
 
 [tool.setuptools.package-data]
 askgov = ["sql_allowlist.json"]
-
