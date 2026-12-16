@@ -137,4 +137,19 @@ SQLGlot validation and an SQLite authorizer.
 SQLite does not provide a dedicated database user.
 Production database roles, identity-based access
 and resource limits remain future requirements.
+## Week 6 - Testing and Quality Assurance
+
+### Project 4: Configurable SQL Allowlist
+
+- Externalized SQL security rules into sql_allowlist.json.
+- Implemented strict Pydantic configuration validation.
+- Implemented fail-closed configuration loading.
+- Preserved existing SQL authorization controls.
+- Verified missing and invalid configuration rejection.
+- Achieved 28 passing automated pytest tests.
+- Achieved 94% SQL guard statement coverage.
+- Passed all 22 existing regression checks.
+- Configured JSON inclusion in Python package distribution.
+- Successfully built and installed an AskGov wheel.
+- Verified configuration loading in an independent environment.
 

@@ -1,37 +1,56 @@
 """SQL access restrictions for AskGov."""
 
+import json
 import sqlite3
+from importlib.resources import files
 
 import sqlglot
 from sqlglot import exp
 from sqlglot.errors import SqlglotError
+
+from pydantic import BaseModel, ConfigDict
 
 
 class SQLSecurityError(ValueError):
     """Raised when a query violates security rules."""
 
 
+class SQLAllowlist(BaseModel):
+    model_config = ConfigDict(
+        extra="forbid",
+        strict=True
+    )
+
+    allowed_columns: dict[str, list[str]]
+    allowed_functions: list[str]
+
+
+def load_allowlist() -> SQLAllowlist:
+    try:
+        config_file = files("askgov").joinpath(
+            "sql_allowlist.json"
+        )
+
+        data = json.loads(
+            config_file.read_text(encoding="utf-8")
+        )
+
+        return SQLAllowlist.model_validate(data)
+
+    except (OSError, ValueError) as error:
+        raise SQLSecurityError(
+            "Unable to load SQL allowlist configuration."
+        ) from error
+
+
+allowlist = load_allowlist()
+
 ALLOWED_COLUMNS = {
-    "artist": {"artistid", "name"},
-
-    "cmn_location": {
-        "sys_id",
-        "name",
-        "city",
-        "state"
-    },
-
-    "incident": {
-        "priority",
-        "state"
-    },
-
-    "sc_request": {
-        "request_state"
-    }
+    table: set(columns)
+    for table, columns in allowlist.allowed_columns.items()
 }
 
-ALLOWED_FUNCTIONS = {"count"}
+ALLOWED_FUNCTIONS = set(allowlist.allowed_functions)
 
 
 def validate_query(query: str) -> None:

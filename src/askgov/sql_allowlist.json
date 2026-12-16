@@ -1,0 +1,24 @@
+{
+    "allowed_columns": {
+        "artist": [
+            "artistid",
+            "name"
+        ],
+        "cmn_location": [
+            "sys_id",
+            "name",
+            "city",
+            "state"
+        ],
+        "incident": [
+            "priority",
+            "state"
+        ],
+        "sc_request": [
+            "request_state"
+        ]
+    },
+    "allowed_functions": [
+        "count"
+    ]
+}
