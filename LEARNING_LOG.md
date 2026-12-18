@@ -152,4 +152,21 @@ and resource limits remain future requirements.
 - Configured JSON inclusion in Python package distribution.
 - Successfully built and installed an AskGov wheel.
 - Verified configuration loading in an independent environment.
+### Project 5: Debugging Assessment
+
+- Reproduced an intentional Python logic error.
+- Diagnosed an AssertionError using pytest.
+- Corrected a comparison operator.
+- Passed all 29 tests during the assessment.
+- Removed temporary assessment files and branch.
+- Independent 30-minute criterion not verified.
+
+### Project 6: Final Verification
+
+- Passed all 28 permanent automated tests.
+- Achieved 94% SQL guard test coverage.
+- Exceeded the 90% coverage requirement.
+- Completed GitHub pull request #1 and merged into main.
+- Verified configurable SQL table and column restrictions.
+- Verified package configuration and installation.
 
