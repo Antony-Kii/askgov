@@ -170,3 +170,77 @@ and resource limits remain future requirements.
 - Verified configurable SQL table and column restrictions.
 - Verified package configuration and installation.
 
+## Week 7 — SQL, REST APIs, Async I/O and Evaluation
+
+### Learning Objectives
+- Execute enterprise SQL queries using joins and aggregations.
+- Understand HTTP, REST APIs and JSON responses.
+- Implement asynchronous API connections.
+- Build secure enterprise data connectors.
+- Establish an AI evaluation dataset.
+
+### Implementation Completed
+- Developed enterprise SQL queries.
+- Documented the API contract.
+- Built a reusable asynchronous HTTP client using HTTPX.
+- Implemented timeouts, exponential backoff and retries.
+- Configured a dedicated ServiceNow integration account.
+- Verified live ServiceNow REST API connectivity.
+- Implemented caller-level authorization and read-only access.
+- Developed the IncidentSummary Pydantic model.
+- Created the TicketSource protocol.
+- Implemented ServiceNowTicketSource and LocalTicketSource.
+- Implemented automated connector contract tests.
+- Created 20 gold evaluation items in eval/dev.jsonl.
+- Developed scripts/verify_eval.py to validate reference answers.
+
+### Testing and Verification
+- Offline regression suite: 46 passed, 1 intentionally skipped.
+- Live connector test suite: 11 passed.
+- ServiceNow incident retrieval: HTTP 200.
+- Unauthorized incident retrieval: no records returned.
+- Unauthorized update attempt: HTTP 403.
+- Gold evaluation items: 20/20 passed.
+- Reference evaluation accuracy: 100%.
+
+### Technical Concepts Learned
+- REST APIs and HTTP status codes
+- HTTP Basic authentication
+- Asynchronous programming (async/await)
+- HTTPX and exponential backoff
+- Data normalization
+- Authentication versus authorization
+- Principle of least privilege
+- Defense in depth
+- Python protocols
+- Mock API responses
+- Parameterized testing
+- Contract testing
+- JSONL files
+- Gold evaluation datasets
+- Automated evaluation and answer validation
+
+### AskGov Architecture Progress
+AskGov now supports two data retrieval capabilities:
+
+1. Secure local SQL database retrieval.
+2. Live ServiceNow REST API retrieval.
+
+Both capabilities have automated testing and security controls.
+
+A local ServiceNow stand-in enables offline development
+using the same TicketSource interface.
+
+The gold evaluation dataset establishes a verified baseline
+for measuring future LLM accuracy.
+
+### Current Limitations
+- Synthetic development data only.
+- Fixed-user ServiceNow integration prototype.
+- Production employee authentication not implemented.
+- SLA evaluation requires additional database fields.
+- LLM answer accuracy has not yet been evaluated.
+
+### Next Milestone
+Week 8 — FastAPI Service and AskGov Project Charter.
+
