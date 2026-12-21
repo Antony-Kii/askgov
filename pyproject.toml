@@ -11,7 +11,8 @@ requires-python = ">=3.14"
 
 dependencies = [
     "pydantic>=2.12,<3",
-    "sqlglot"
+    "sqlglot",
+    "httpx",
 ]
 
 [tool.setuptools.packages.find]
