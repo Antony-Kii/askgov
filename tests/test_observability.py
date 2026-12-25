@@ -1,4 +1,4 @@
-
+import sqlite3
 import json
 import logging
 from uuid import UUID
@@ -6,8 +6,9 @@ from uuid import UUID
 import pytest
 from fastapi.testclient import TestClient
 
-from askgov.api import app
+from askgov.api import app, get_query_runner
 from askgov.observability import request_logger
+from askgov.query_runner import QueryRunner
 
 
 @pytest.fixture
@@ -71,7 +72,38 @@ def test_unique_request_ids(capture_request_logs):
     assert events[1]["request_id"] == second_id
 
 
-def test_security_rejection_logging(capture_request_logs):
+def test_security_rejection_logging(
+    capture_request_logs, tmp_path, monkeypatch
+):
+    database_path = tmp_path / "observability.sqlite"
+
+    connection = sqlite3.connect(database_path)
+
+    try:
+        connection.execute("""
+            CREATE TABLE incident (
+                priority INTEGER,
+                state TEXT,
+                caller_id TEXT
+            )
+        """)
+
+        connection.execute("""
+            INSERT INTO incident
+            VALUES (2, 'new', 'EMP001')
+        """)
+
+        connection.commit()
+
+    finally:
+        connection.close()
+
+    monkeypatch.setitem(
+        app.dependency_overrides,
+        get_query_runner,
+        lambda: QueryRunner(database_path),
+    )
+
     with TestClient(app) as client:
         response = client.post(
             "/query",
