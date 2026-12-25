@@ -13,6 +13,8 @@ dependencies = [
     "pydantic>=2.12,<3",
     "sqlglot",
     "httpx",
+    "fastapi",
+    "uvicorn",
 ]
 
 [tool.setuptools.packages.find]
@@ -21,6 +23,7 @@ where = ["src"]
 dev = [
     "pytest>=9.2,<10",
     "pytest-cov>=7.1,<8",
+    "httpx2",
 ]
 
 [tool.pytest.ini_options]

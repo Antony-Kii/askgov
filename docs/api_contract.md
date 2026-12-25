@@ -61,12 +61,13 @@ The existing SQL allowlist remains unchanged.
 ## HTTP Status Codes
 
 - 200: Successful request
-- 400: Invalid request
+- 400: Unsupported query result or invalid request
 - 401: Authentication required or invalid
-- 403: Access forbidden
+- 403: Access forbidden or SQL security policy violation
 - 404: Resource not found
+- 422: Request body validation failed
 - 429: Rate limit exceeded
-- 500: Internal server error
+- 500: Internal server or database error
 - 503: Service temporarily unavailable
 
 ## Security Requirements
@@ -85,3 +86,49 @@ The existing SQL allowlist remains unchanged.
 - Test HTTP 429 and retryable 5xx responses.
 - Apply exponential backoff.
 - Return structured error responses.
+
+
+## Observability
+
+AskGov uses HTTP middleware to generate structured JSON
+request logs and track API performance.
+
+Each request log includes:
+
+- timestamp (UTC)
+- event
+- service
+- request_id
+- method
+- path
+- status_code
+- duration_ms
+
+A unique UUID is generated for every request.
+The X-Request-ID response header allows clients to
+correlate handled API responses with server logs.
+
+### Logging Security
+
+Structured request logs exclude:
+
+- Raw SQL queries
+- Request and response bodies
+- Authentication credentials
+- Authorization headers
+- Query parameter values
+- Employee ticket contents
+
+### Current Environment
+
+Logs are written to the application console.
+Centralized log collection, dashboards, and alerting
+are reserved for future implementation.
+
+The default ticket endpoint uses synthetic local
+data and a fixed demonstration identity.
+Production user authentication is not yet implemented.
+
+Live ServiceNow integration is verified through
+opt-in integration tests.
+

@@ -241,6 +241,67 @@ for measuring future LLM accuracy.
 - SLA evaluation requires additional database fields.
 - LLM answer accuracy has not yet been evaluated.
 
-### Next Milestone
-Week 8 — FastAPI Service and AskGov Project Charter.
 
+## Week 8 - FastAPI Services and AskGov Project Charter
+
+Implementation completion date: December 25, 2026.
+
+### Technical Accomplishments
+
+- Implemented a FastAPI backend with four API endpoints:
+  - GET /health
+  - GET /schema
+  - POST /query
+  - GET /tickets/me
+- Integrated secure SQL execution and allowlist enforcement.
+- Validated live ServiceNow REST API integration.
+- Implemented structured JSON logging, request correlation
+  IDs, and request latency tracking.
+- Implemented automated API and observability tests.
+- Created a Makefile for standardized testing, database
+  initialization, and reference evaluations.
+- Resolved clean-clone reproducibility and test isolation
+  issues through temporary database fixtures.
+
+### Product and Governance Accomplishments
+
+- Completed the comprehensive AskGov project charter.
+- Completed the executive project charter.
+- Defined five enterprise user personas and three
+  incremental product releases.
+- Established Microsoft Teams as the long-term
+  employee interaction platform.
+- Defined security, privacy, and data governance boundaries.
+- Documented federal ethics approval for the personal project.
+- Incorporated Grafana into the observability roadmap.
+- Established AI evaluation and operational performance targets.
+
+### Verified Engineering Results
+
+- Automated tests: 74 passed, 2 optional live tests skipped.
+- Live ServiceNow integration tests: 2 of 2 passed individually.
+- API and observability statement coverage: 100%
+  in the Week 8 coverage assessment.
+- Reference evaluation: 20 of 20 passed.
+- Clean-clone reproducibility: Passed.
+- Automatic synthetic database generation: Passed.
+
+### Key Engineering Lessons
+
+- FastAPI converts Python functions into REST API endpoints.
+- Middleware enables centralized request processing and logging.
+- Dependency injection improves testability and modularity.
+- Pytest fixtures isolate test resources.
+- HTTP status codes communicate API outcomes.
+- Makefiles standardize engineering workflows.
+- Clean-clone testing exposes hidden dependencies.
+- Statement coverage does not guarantee complete correctness.
+
+### Gate 1 Status
+
+- Implementation and reproducibility requirements: Passed.
+- Project charter: Completed and committed.
+- Formal independent coding assessment: Deferred by project lead.
+- Formal technical knowledge verification: Outstanding.
+- Overall formal Gate 1 assessment: Pending completion
+  of outstanding assessment requirements.

@@ -53,3 +53,42 @@ python scripts/verify_database.py
 
 The local development database uses synthetic
 ServiceNow-style records.
+
+
+## Development Workflow
+
+Create and activate a Python virtual environment, then
+install the project and development dependencies:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e ".[dev]"
+```
+
+Run the standardized engineering commands:
+
+```bash
+make test
+make db
+make eval
+```
+
+Start the local FastAPI development server:
+
+```bash
+python -m uvicorn askgov.api:app --reload --host 127.0.0.1 --port 8000 --no-access-log
+```
+
+Interactive API documentation:
+http://127.0.0.1:8000/docs
+
+### Project Documentation
+
+- [API Contract](docs/api_contract.md)
+- [Comprehensive Project Charter](docs/project_charter.md)
+- [Executive Project Charter](docs/executive_charter.md)
+
+AskGov is a synthetic-data educational prototype.
+Production authentication and agency deployment are
+not implemented.
