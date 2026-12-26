@@ -92,3 +92,44 @@ http://127.0.0.1:8000/docs
 AskGov is a synthetic-data educational prototype.
 Production authentication and agency deployment are
 not implemented.
+
+## Policy Corpus and Evaluation - Week 9
+
+AskGov includes 15 synthetic employee policy documents,
+a trusted link registry, a local demonstration intranet
+and a 50-item development evaluation dataset.
+
+### Validation
+
+Run the following commands from the project root:
+
+```bash
+make test
+make eval
+make validate
+```
+
+### Local Demonstration Intranet
+
+```bash
+make intranet
+python -m http.server 8001 --bind 127.0.0.1 --directory intranet
+```
+
+Open http://127.0.0.1:8001 in a browser.
+
+With the server running, use a second terminal:
+
+```bash
+make verify-links
+```
+
+### Data Documentation
+
+- [Data Card](docs/data_card.md)
+- [Data Quality Notes](practice/week09/data_quality_notes.md)
+
+All data is synthetic. The intranet is a local demonstration
+and does not provide production authentication.
+
+Policy reference validation is not a measure of LLM accuracy.

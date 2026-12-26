@@ -1,0 +1,12 @@
+
+ticket_id,department,resolution_hours
+T001,IT,2
+T002,HR,4
+T003,it,6
+T004,HR,8
+T005,IT,10
+T005,IT,10
+T006,HR,
+T007,IT,-3
+T008,Unknown,4
+T009,Training,invalid

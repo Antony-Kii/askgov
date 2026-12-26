@@ -18,11 +18,22 @@ def main():
         if line.strip()
     ]
 
-    if len(items) != 20:
-        raise ValueError("Expected exactly 20 evaluation items")
-
     if len({item["id"] for item in items}) != len(items):
         raise ValueError("Duplicate evaluation IDs")
+
+    if any(
+        item.get("route", "sql") not in {"sql", "policy"}
+        for item in items
+    ):
+        raise ValueError("Unknown evaluation route")
+
+    items = [
+        item for item in items
+        if item.get("route", "sql") == "sql"
+    ]
+
+    if len(items) != 20:
+        raise ValueError("Expected exactly 20 SQL evaluation items")
 
     passed = 0
     failed = 0
@@ -50,7 +61,7 @@ def main():
             failed += 1
             print(f"ERROR: {item['id']} - {error}")
 
-    print("\nEvaluation Summary")
+    print("\nSQL Evaluation Summary")
     print(f"Total:    {len(items)}")
     print(f"Passed:   {passed}")
     print(f"Failed:   {failed}")
