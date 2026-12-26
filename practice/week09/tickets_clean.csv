@@ -1,0 +1,6 @@
+ticket_id,department,resolution_hours
+T001,IT,2.0
+T002,HR,4.0
+T003,IT,6.0
+T004,HR,8.0
+T005,IT,10.0

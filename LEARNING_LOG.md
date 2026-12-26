@@ -305,3 +305,45 @@ Implementation completion date: December 25, 2026.
 - Formal technical knowledge verification: Outstanding.
 - Overall formal Gate 1 assessment: Pending completion
   of outstanding assessment requirements.
+
+
+## Week 9 - NumPy, pandas, Data Quality and Corpus Design
+
+Date: December 26, 2026
+
+### Projects Implemented
+
+1. NumPy and pandas numerical and structured data analysis.
+2. Synthetic data profiling, cleaning and leakage documentation.
+3. Versioned corpus of 15 synthetic employee policy documents.
+4. Trusted link registry and local demonstration intranet.
+5. Development evaluation dataset expanded from 20 to 50 items.
+6. Pydantic corpus validation, automated tests and data card.
+
+### Verified Results
+
+- Original automated tests: 74 passing.
+- New automated tests: 7 passing.
+- Total automated tests: 81 passing, 2 optional live tests skipped.
+- SQL reference evaluation: 20/20 passing.
+- Policy corpus: 15 validated documents.
+- Link registry: 15/15 policy URLs verified.
+- Development dataset: 20 SQL and 30 policy questions.
+
+### Key Engineering Lessons
+
+- NumPy supports numerical computation.
+- pandas supports structured data analysis and cleaning.
+- Data leakage can artificially inflate model performance.
+- Metadata supports document provenance and governance.
+- Trusted link registries constrain source URL selection.
+- Schema validation helps prevent malformed data.
+- Data cards communicate dataset limitations and intended use.
+- Reference-data validation does not establish LLM accuracy.
+
+### Assessment Status
+
+Week 9 implementation and local validation passed.
+Clean-clone verification and GitHub closeout remain pending.
+
+The deferred formal Gate 1 assessment remains outstanding.

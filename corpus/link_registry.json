@@ -1,0 +1,170 @@
+{
+    "version": "1.0",
+    "links": {
+        "hr-benefits": {
+            "doc_id": "hr-benefits",
+            "title": "Employee Benefits Policy",
+            "category": "HR",
+            "source_url": "http://127.0.0.1:8001/policies/hr-benefits.html",
+            "owner": "Human Resources",
+            "acl_tier": "employee",
+            "effective_date": "2026-12-26",
+            "version": "1.0",
+            "source_path": "corpus/policies/hr-benefits.md"
+        },
+        "hr-employee-records": {
+            "doc_id": "hr-employee-records",
+            "title": "Employee Records Policy",
+            "category": "HR",
+            "source_url": "http://127.0.0.1:8001/policies/hr-employee-records.html",
+            "owner": "Human Resources",
+            "acl_tier": "employee",
+            "effective_date": "2026-12-26",
+            "version": "1.0",
+            "source_path": "corpus/policies/hr-employee-records.md"
+        },
+        "hr-leave": {
+            "doc_id": "hr-leave",
+            "title": "Employee Leave Policy",
+            "category": "HR",
+            "source_url": "http://127.0.0.1:8001/policies/hr-leave.html",
+            "owner": "Human Resources",
+            "acl_tier": "employee",
+            "effective_date": "2026-12-26",
+            "version": "1.0",
+            "source_path": "corpus/policies/hr-leave.md"
+        },
+        "hr-timekeeping": {
+            "doc_id": "hr-timekeeping",
+            "title": "Timekeeping Policy",
+            "category": "HR",
+            "source_url": "http://127.0.0.1:8001/policies/hr-timekeeping.html",
+            "owner": "Human Resources",
+            "acl_tier": "employee",
+            "effective_date": "2026-12-26",
+            "version": "1.0",
+            "source_path": "corpus/policies/hr-timekeeping.md"
+        },
+        "it-device-support": {
+            "doc_id": "it-device-support",
+            "title": "Device Support Policy",
+            "category": "IT",
+            "source_url": "http://127.0.0.1:8001/policies/it-device-support.html",
+            "owner": "Office of Information Technology",
+            "acl_tier": "employee",
+            "effective_date": "2026-12-26",
+            "version": "1.0",
+            "source_path": "corpus/policies/it-device-support.md"
+        },
+        "it-incident-reporting": {
+            "doc_id": "it-incident-reporting",
+            "title": "IT Incident Reporting Policy",
+            "category": "IT",
+            "source_url": "http://127.0.0.1:8001/policies/it-incident-reporting.html",
+            "owner": "Office of Information Technology",
+            "acl_tier": "employee",
+            "effective_date": "2026-12-26",
+            "version": "1.0",
+            "source_path": "corpus/policies/it-incident-reporting.md"
+        },
+        "it-password-reset": {
+            "doc_id": "it-password-reset",
+            "title": "Password Reset Policy",
+            "category": "IT",
+            "source_url": "http://127.0.0.1:8001/policies/it-password-reset.html",
+            "owner": "Office of Information Technology",
+            "acl_tier": "employee",
+            "effective_date": "2026-12-26",
+            "version": "1.0",
+            "source_path": "corpus/policies/it-password-reset.md"
+        },
+        "it-software-requests": {
+            "doc_id": "it-software-requests",
+            "title": "Software Request Policy",
+            "category": "IT",
+            "source_url": "http://127.0.0.1:8001/policies/it-software-requests.html",
+            "owner": "Office of Information Technology",
+            "acl_tier": "employee",
+            "effective_date": "2026-12-26",
+            "version": "1.0",
+            "source_path": "corpus/policies/it-software-requests.md"
+        },
+        "telework-agreements": {
+            "doc_id": "telework-agreements",
+            "title": "Telework Agreement Policy",
+            "category": "Telework",
+            "source_url": "http://127.0.0.1:8001/policies/telework-agreements.html",
+            "owner": "Human Resources",
+            "acl_tier": "employee",
+            "effective_date": "2026-12-26",
+            "version": "1.0",
+            "source_path": "corpus/policies/telework-agreements.md"
+        },
+        "telework-eligibility": {
+            "doc_id": "telework-eligibility",
+            "title": "Telework Eligibility Policy",
+            "category": "Telework",
+            "source_url": "http://127.0.0.1:8001/policies/telework-eligibility.html",
+            "owner": "Human Resources",
+            "acl_tier": "employee",
+            "effective_date": "2026-12-26",
+            "version": "1.0",
+            "source_path": "corpus/policies/telework-eligibility.md"
+        },
+        "telework-equipment": {
+            "doc_id": "telework-equipment",
+            "title": "Telework Equipment Policy",
+            "category": "Telework",
+            "source_url": "http://127.0.0.1:8001/policies/telework-equipment.html",
+            "owner": "Office of Information Technology",
+            "acl_tier": "employee",
+            "effective_date": "2026-12-26",
+            "version": "1.0",
+            "source_path": "corpus/policies/telework-equipment.md"
+        },
+        "telework-security": {
+            "doc_id": "telework-security",
+            "title": "Remote Work Security Policy",
+            "category": "Telework",
+            "source_url": "http://127.0.0.1:8001/policies/telework-security.html",
+            "owner": "Office of Information Technology",
+            "acl_tier": "employee",
+            "effective_date": "2026-12-26",
+            "version": "1.0",
+            "source_path": "corpus/policies/telework-security.md"
+        },
+        "training-development": {
+            "doc_id": "training-development",
+            "title": "Professional Development Policy",
+            "category": "Training",
+            "source_url": "http://127.0.0.1:8001/policies/training-development.html",
+            "owner": "Learning and Development",
+            "acl_tier": "employee",
+            "effective_date": "2026-12-26",
+            "version": "1.0",
+            "source_path": "corpus/policies/training-development.md"
+        },
+        "training-mandatory": {
+            "doc_id": "training-mandatory",
+            "title": "Mandatory Training Policy",
+            "category": "Training",
+            "source_url": "http://127.0.0.1:8001/policies/training-mandatory.html",
+            "owner": "Learning and Development",
+            "acl_tier": "employee",
+            "effective_date": "2026-12-26",
+            "version": "1.0",
+            "source_path": "corpus/policies/training-mandatory.md"
+        },
+        "training-records": {
+            "doc_id": "training-records",
+            "title": "Training Records Policy",
+            "category": "Training",
+            "source_url": "http://127.0.0.1:8001/policies/training-records.html",
+            "owner": "Learning and Development",
+            "acl_tier": "employee",
+            "effective_date": "2026-12-26",
+            "version": "1.0",
+            "source_path": "corpus/policies/training-records.md"
+        }
+    }
+}
