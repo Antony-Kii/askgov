@@ -348,3 +348,85 @@ Clean-clone verification passed on December 26, 2026.
 All 81 automated tests passed, the database was regenerated,
 all 50 evaluation records were validated, and the intranet
 was regenerated without changes to tracked files.
+
+
+## Week 10 — Probability, Statistics, Linear Algebra and AI Evaluation
+
+### Learning Objectives
+
+- Conditional probability and Bayes' theorem.
+- Confusion matrices and classification metrics.
+- Accuracy, precision, recall, specificity, and F1 score.
+- Majority-class baseline comparisons.
+- Vector dot products and matrix multiplication.
+- Cosine similarity and vector projection.
+- Recall@5 and exact-match answer evaluation.
+- Tool/API correctness evaluation.
+- Wilson 95% confidence intervals.
+- Paired McNemar statistical testing.
+
+### Engineering Deliverables
+
+- Five Python practice demonstrations.
+- Reusable evaluation metrics module.
+- Reusable statistical evaluation module.
+- Evaluation methodology documentation.
+- 32 new automated evaluation tests.
+
+### Verified Results
+
+- Previous automated tests: 81 passing.
+- New automated tests: 32 passing.
+- Total automated tests: 113 passing.
+- Optional live ServiceNow tests: 2 skipped.
+- SQL reference evaluation: 20/20 passing.
+- Policy corpus: 15 validated documents.
+- Development evaluation dataset: 50 validated questions.
+
+### Statistical Demonstration
+
+Observed accuracy remained at 80% across three sample sizes.
+
+| Sample Size | Wilson 95% CI | CI Width |
+|---:|---|---:|
+| 30 | 62.7%-90.5% | 27.8 percentage points |
+| 100 | 71.1%-86.7% | 15.5 percentage points |
+| 150 | 72.9%-85.6% | 12.7 percentage points |
+
+The synthetic paired model comparison demonstrated:
+
+- Baseline accuracy: 40%.
+- Candidate accuracy: 80%.
+- Exact McNemar p-value: 0.0386.
+- Statistically significant difference at the 5% threshold.
+
+### Key Engineering Lessons
+
+- High accuracy can conceal poor minority-class performance.
+- Precision and recall measure different types of errors.
+- Cosine similarity supports vector-based document retrieval.
+- Retrieval accuracy and answer accuracy are distinct metrics.
+- Larger representative evaluation samples reduce uncertainty.
+- Paired statistical testing helps identify meaningful changes.
+- Statistical significance does not establish production readiness.
+- Regression testing helps detect unintended software changes.
+
+### Assessment Status
+
+Week 10 implementation and local regression testing passed
+on December 28, 2026.
+
+Clean-clone reproducibility verification passed on December 28, 2026.
+
+All 113 automated tests passed, 2 optional live ServiceNow tests
+were skipped, the database was regenerated successfully, and
+all 50 development evaluation records were validated.
+
+The evaluation metrics, Wilson confidence intervals, and exact
+McNemar test reproduced their expected demonstration results
+in a freshly installed Python environment.
+
+GitHub integration is tracked through the Week 10 pull request.
+
+All AI evaluation demonstration results are synthetic.
+The deferred formal Gate 1 assessment remains outstanding.

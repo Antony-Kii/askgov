@@ -133,3 +133,43 @@ All data is synthetic. The intranet is a local demonstration
 and does not provide production authentication.
 
 Policy reference validation is not a measure of LLM accuracy.
+
+
+## Week 10 — AI Evaluation and Statistical Foundations
+
+AskGov includes reusable evaluation and statistical
+comparison utilities supporting:
+
+- Policy and link Recall@5.
+- Exact-match answer accuracy.
+- SQL tool/API accuracy.
+- Wilson 95% confidence intervals.
+- Exact paired McNemar statistical comparisons.
+- Missing prediction and invalid input handling.
+
+### Evaluation Demonstrations
+
+Run from the repository root with the virtual environment
+activated:
+
+```bash
+python practice/week10/probability_demo.py
+python practice/week10/classification_metrics.py
+python practice/week10/linear_algebra_demo.py
+python practice/week10/evaluation_demo.py
+python practice/week10/statistics_demo.py
+```
+
+### Verified Engineering Results
+
+- 113 automated tests passed.
+- 2 optional live ServiceNow tests skipped.
+- 20/20 SQL reference evaluations passed.
+- 15 synthetic policy documents validated.
+- 50 development evaluation records validated.
+
+See [Evaluation Methodology](docs/evaluation_methodology.md)
+for statistical methods, evaluation definitions, and limitations.
+
+Demonstration metrics are synthetic and do not represent
+measured production AI performance.
