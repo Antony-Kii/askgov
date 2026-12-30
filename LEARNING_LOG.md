@@ -512,7 +512,13 @@ with unchanged reference answers.
 - 40/40 SQL reference evaluations passed.
 - All corpus validation checks passed.
 
-Week 11 implementation and local regression testing passed.
-Clean-clone verification and formal closeout remain pending.
+Week 11 implementation, local regression testing and
+clean-clone reproducibility verification passed.
+
+The fresh environment reproduced all 125 passing automated
+tests, 40 SQL reference evaluations, 100 development records,
+and the expected classification and retrieval metrics.
+
+GitHub merge and formal closeout remain pending.
 
 The deferred formal Gate 1 assessment remains outstanding.
