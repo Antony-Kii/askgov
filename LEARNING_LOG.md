@@ -430,3 +430,89 @@ GitHub integration is tracked through the Week 10 pull request.
 
 All AI evaluation demonstration results are synthetic.
 The deferred formal Gate 1 assessment remains outstanding.
+
+## Week 11 — Machine Learning and Information Retrieval
+
+### Learning objectives
+
+- Understand term frequency and inverse document frequency.
+- Understand cosine similarity and lexical document ranking.
+- Implement BM25 retrieval.
+- Understand logistic regression, sigmoid activation,
+  loss functions and gradient descent.
+- Develop a text-based binary route classifier.
+- Evaluate models against a majority-class baseline.
+- Apply statistical evaluation methods introduced in Week 10.
+- Understand uncertainty handling and data leakage prevention.
+
+### Practice implementations
+
+- practice/week11/tfidf_demo.py
+- practice/week11/bm25_demo.py
+- practice/week11/logistic_regression_demo.py
+- practice/week11/route_classifier_demo.py
+
+### AskGov engineering implementations
+
+- src/askgov/bm25.py
+- src/askgov/route_classifier.py
+- data/route_training.jsonl
+- scripts/evaluate_baselines.py
+- scripts/extend_week11_eval.py
+- tests/test_bm25.py
+- tests/test_route_classifier.py
+
+### Evaluation dataset
+
+- 16 separate synthetic classifier training questions.
+- 8 SQL and 8 policy training questions.
+- 100 development evaluation questions.
+- 40 SQL and 60 policy evaluation questions.
+- 15 synthetic policy documents.
+- 4 question formulations per policy document.
+- Zero exact normalized training/evaluation overlap.
+
+The original 50 evaluation records were preserved.
+The additional 50 records are paraphrased counterparts
+with unchanged reference answers.
+
+### Evaluation comparison
+
+| Metric | 50 questions | 100 questions |
+|---|---:|---:|
+| Baseline accuracy | 60.0% | 60.0% |
+| Route accuracy | 92.0% | 90.0% |
+| Policy Recall@1 | 93.3% | 91.7% |
+| Policy Recall@5 | 96.7% | 96.7% |
+| Link Recall@5 | 96.7% | 96.7% |
+| Uncertain predictions | 3 | 8 |
+
+### Key engineering lessons
+
+- TF-IDF gives greater importance to distinctive terms.
+- BM25 accounts for term frequency saturation and
+  document length.
+- Logistic regression learns classification weights
+  through optimization.
+- Training accuracy does not establish generalization.
+- Uncertainty handling helps avoid forced classifications.
+- Retrieval recall and route accuracy measure different
+  system components.
+- Larger development datasets may reveal model weaknesses.
+- Exact duplicate detection does not eliminate semantic
+  data leakage.
+- Correlated paraphrases limit statistical inference.
+- Regression testing protects existing application behavior.
+
+### Verification status
+
+- 12 new automated tests passed.
+- 125 total automated tests passed.
+- 2 optional live ServiceNow tests skipped.
+- 40/40 SQL reference evaluations passed.
+- All corpus validation checks passed.
+
+Week 11 implementation and local regression testing passed.
+Clean-clone verification and formal closeout remain pending.
+
+The deferred formal Gate 1 assessment remains outstanding.

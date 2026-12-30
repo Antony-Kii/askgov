@@ -108,7 +108,7 @@ def validate_week09(root):
         if line.strip()
     ]
 
-    require(len(items) == 50, "Expected 50 questions")
+    require(len(items) == 100, "Expected 100 questions")
 
     require(
         len({item["id"] for item in items}) == len(items),
@@ -182,20 +182,20 @@ def validate_week09(root):
             policy_counts[source] += 1
 
     require(
-        counts["sql"] == 20,
-        "Expected 20 SQL questions"
+        counts["sql"] == 40,
+        "Expected 40 SQL questions"
     )
 
     require(
-        counts["policy"] == 30,
-        "Expected 30 policy questions"
+        counts["policy"] == 60,
+        "Expected 60 policy questions"
     )
 
     require(
         policy_counts == Counter({
-            doc_id: 2 for doc_id in documents
+            doc_id: 4 for doc_id in documents
         }),
-        "Expected two questions per policy"
+        "Expected four questions per policy"
     )
 
     return {
@@ -212,7 +212,7 @@ if __name__ == "__main__":
 
     results = validate_week09(root)
 
-    print("=== Week 9 Validation Summary ===")
+    print("=== Week 11 Validation Summary ===")
 
     for key, value in results.items():
         print(f"{key}: {value}")

@@ -1,0 +1,16 @@
+{"question":"where can staff read annual leave guidance","route":"policy"}
+{"question":"explain password reset policy for employees","route":"policy"}
+{"question":"what does remote work security guidance require","route":"policy"}
+{"question":"where are employee benefits rules documented","route":"policy"}
+{"question":"explain device support procedures for staff","route":"policy"}
+{"question":"what is mandatory training policy for employees","route":"policy"}
+{"question":"where can staff find timekeeping guidance","route":"policy"}
+{"question":"explain software request approval policy","route":"policy"}
+{"question":"count incidents grouped by priority","route":"sql"}
+{"question":"count service requests by status","route":"sql"}
+{"question":"show total number of resolved incidents","route":"sql"}
+{"question":"list open incidents by assignment group","route":"sql"}
+{"question":"show total service requests by category","route":"sql"}
+{"question":"how many tickets have closed status","route":"sql"}
+{"question":"count pending service requests","route":"sql"}
+{"question":"list incidents with high priority","route":"sql"}
