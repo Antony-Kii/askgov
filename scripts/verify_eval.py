@@ -32,8 +32,8 @@ def main():
         if item.get("route", "sql") == "sql"
     ]
 
-    if len(items) != 20:
-        raise ValueError("Expected exactly 20 SQL evaluation items")
+    if len(items) != 40:
+        raise ValueError("Expected exactly 40 SQL evaluation items")
 
     passed = 0
     failed = 0

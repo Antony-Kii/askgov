@@ -35,14 +35,14 @@ def write_eval(path, items):
     )
 
 
-def test_valid_week09_corpus(sample_project):
+def test_valid_week11_corpus(sample_project):
     result = validate_week09(sample_project)
 
     assert result["documents"] == 15
     assert result["links"] == 15
-    assert result["sql_questions"] == 20
-    assert result["policy_questions"] == 30
-    assert result["total_questions"] == 50
+    assert result["sql_questions"] == 40
+    assert result["policy_questions"] == 60
+    assert result["total_questions"] == 100
 
 
 def test_missing_policy_metadata(sample_project):

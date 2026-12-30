@@ -98,3 +98,83 @@ the selected threshold.
 - Reference validation does not establish actual LLM accuracy.
 - Production authorization and formal governance assessments
   are separate requirements.
+
+## Week 11 — Classical ML and Retrieval Baselines
+
+### Classification methodology
+
+The TF-IDF logistic regression classifier is trained on
+16 synthetic labeled questions, balanced between SQL
+and policy routes.
+
+The development evaluation dataset is separate from
+the training dataset. Normalized question matching is
+used to detect exact training/evaluation overlap.
+
+The always-policy classifier serves as the
+majority-class baseline.
+
+Uncertain predictions are counted as incorrect when
+calculating overall route accuracy.
+
+### Retrieval methodology
+
+BM25 ranks the 15 synthetic policy documents using
+lexical relevance, term frequency saturation and
+document length normalization.
+
+Policy Recall@1 measures whether the reference document
+appears first.
+
+Policy Recall@5 measures whether the reference document
+appears within the five highest-ranked results.
+
+Link Recall@5 measures whether the expected registered
+policy link appears within the five retrieved links.
+
+Retrieval is evaluated using the reference policy route,
+independently of the predicted classification route.
+
+Registered links are derived from document metadata.
+Link Recall@5 is therefore not an independent test
+of link generation or HTTP availability.
+
+### Statistical results
+
+| Metric | Observed result | Wilson 95% CI |
+|---|---:|---:|
+| Baseline accuracy | 60/100 (60.0%) | 50.2%-69.1% |
+| Route accuracy | 90/100 (90.0%) | 82.6%-94.5% |
+| Policy Recall@1 | 55/60 (91.7%) | 81.9%-96.4% |
+| Policy Recall@5 | 58/60 (96.7%) | 88.6%-99.1% |
+| Link Recall@5 | 58/60 (96.7%) | 88.6%-99.1% |
+
+Exact paired McNemar comparison:
+
+- Both correct: 51.
+- Baseline only correct: 9.
+- Classifier only correct: 39.
+- Both incorrect: 1.
+- Nominal exact p-value: approximately 0.00001522.
+
+### Interpretation and limitations
+
+The route classifier achieved a 30 percentage-point
+improvement over the always-policy baseline.
+
+The additional 50 evaluation questions are paraphrased
+versions of the original 50 records. Consequently,
+the expanded observations are correlated.
+
+Wilson confidence intervals and McNemar results for
+the expanded dataset must be treated as nominal
+statistics rather than definitive independent-sample
+inference.
+
+Classifier probabilities have not been calibrated.
+
+The SQL reference evaluation executes predefined SQL
+statements and does not measure generated SQL accuracy.
+
+No end-to-end LLM answer generation, production
+authorization or operational readiness is established.

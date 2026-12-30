@@ -173,3 +173,56 @@ for statistical methods, evaluation definitions, and limitations.
 
 Demonstration metrics are synthetic and do not represent
 measured production AI performance.
+
+## Week 11 — Machine Learning and Information Retrieval
+
+AskGov now includes classical machine learning and lexical
+information retrieval components.
+
+### Implemented capabilities
+
+- TF-IDF text vectorization and cosine similarity.
+- BM25 document ranking with length normalization.
+- Logistic regression using gradient descent.
+- TF-IDF logistic regression route classification.
+- Uncertainty handling for unfamiliar or ambiguous questions.
+- Reusable classification and retrieval baseline evaluation.
+- Expanded development evaluation dataset of 100 questions.
+- Automated BM25 and route classifier tests.
+
+### Evaluation results
+
+| Metric | Result |
+|---|---:|
+| Always-policy baseline accuracy | 60.0% |
+| TF-IDF route classification accuracy | 90.0% |
+| SQL classification recall | 97.5% |
+| Policy classification recall | 85.0% |
+| Policy Recall@1 | 91.7% |
+| Policy Recall@5 | 96.7% |
+| Link Recall@5 | 96.7% |
+| Uncertain prediction rate | 8.0% |
+
+### Reproduce the evaluation
+
+Run `python scripts/evaluate_baselines.py` from the
+repository root with the virtual environment activated.
+
+### Verification
+
+- 125 automated tests passed.
+- 2 optional live ServiceNow tests skipped.
+- 40/40 SQL reference evaluations passed.
+- 100 development evaluation records validated.
+- 15 synthetic policy documents and registered links validated.
+- Zero exact normalized training/evaluation question overlap.
+
+### Limitations
+
+The evaluation dataset is synthetic and includes 50
+paraphrased counterparts of the original 50 questions.
+The expanded records are not statistically independent.
+
+Retrieval and classification are evaluated separately.
+These results do not establish end-to-end LLM answer
+accuracy, production readiness, or authorization.

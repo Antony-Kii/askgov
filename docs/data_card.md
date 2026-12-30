@@ -91,3 +91,50 @@ when source policies change.
 
 Run automated validation and regression tests before merging
 dataset changes.
+
+## Week 11 — Dataset Expansion
+
+### Current dataset inventory
+
+| Dataset | Records |
+|---|---:|
+| Route classifier training questions | 16 |
+| SQL development evaluation questions | 40 |
+| Policy development evaluation questions | 60 |
+| Total development evaluation questions | 100 |
+| Synthetic policy documents | 15 |
+| Registered policy links | 15 |
+
+### Dataset provenance
+
+All records are synthetic.
+
+The original development dataset contains 50 records
+with IDs gold_001 through gold_050.
+
+The additional 50 records, gold_051 through gold_100,
+are paraphrased variants with their original reference
+answers, SQL statements and links preserved.
+
+The expanded dataset tests variations in natural
+language phrasing rather than introducing 50 entirely
+independent evaluation scenarios.
+
+### Data quality controls
+
+- Unique evaluation record IDs.
+- Unique normalized evaluation questions at expansion.
+- Zero exact normalized training/evaluation overlap.
+- Valid policy document and link references.
+- Four evaluation question formulations per policy.
+- Verified deterministic SQL reference results.
+- Existing corpus and metadata validation.
+
+### Usage limitations
+
+The dataset is intended for development, experimentation
+and regression testing.
+
+It is not a representative production benchmark,
+an independent held-out test dataset or a basis
+for production authorization.
