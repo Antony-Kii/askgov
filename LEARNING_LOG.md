@@ -522,3 +522,80 @@ and the expected classification and retrieval metrics.
 GitHub merge and formal closeout remain pending.
 
 The deferred formal Gate 1 assessment remains outstanding.
+
+## Week 12 — Transformers, Tokenization and Embeddings
+
+### Learning Objectives
+
+- Understand tokenization and attention mechanisms.
+- Implement a reproducible next-character predictor.
+- Generate local semantic embeddings.
+- Compare keyword and dense retrieval approaches.
+- Understand open-weight models and quantization.
+- Secure local notebook kernel communication.
+
+### Experimental Results
+
+- BPE token reduction: 48.4%.
+- Next-character training loss: 3.0899 to 1.4097.
+- Next-character training accuracy: 46.2%.
+- Next-character validation accuracy: 51.0%.
+- Policy documents embedded: 15.
+- Database schema descriptions embedded: 4.
+- Embedding dimensions: 768.
+- Dense Recall@1: 98.3%.
+- Dense Recall@5: 100.0%.
+- BM25 Recall@5: 96.7%.
+- McNemar p-value: 0.500000.
+
+### Automated Testing
+
+- Embedding tests: 6 passed.
+- Dense retrieval tests: 6 passed.
+- Full regression suite: 137 passed, 2 skipped.
+
+### Reproducibility and Security
+
+- Lab B notebook executed twice successfully.
+- Fixed-seed output comparison passed.
+- Learning curve SHA-256 comparison passed.
+- CurveZMQ encryption compatibility verified.
+- TCP kernel encryption enforced.
+- Encrypted notebook executions verified.
+
+### Engineering Lessons
+
+Dense retrieval can recover relevant documents even
+when user questions use different terminology.
+
+Retrieval accuracy must be distinguished from answer
+accuracy and statistical significance.
+
+Reproducibility, dependency management and security
+are essential engineering responsibilities.
+
+### Governance
+
+Results are limited to synthetic development data.
+
+The deferred formal Gate 1 assessment remains
+outstanding.
+
+### Verification Status
+
+- Implementation commit: 4a614be.
+- Clean-clone verification: Passed.
+- Fresh Python virtual environment installation: Passed.
+- Dependency compatibility: Passed.
+- Regression suite: 137 passed, 2 skipped.
+- SQL evaluation and corpus validation: Passed.
+- Dense Recall@1 reproduced: 98.3%.
+- Dense Recall@5 reproduced: 100.0%.
+- Encrypted Jupyter kernel execution: Passed.
+- Fixed-seed notebook reproducibility: Passed.
+- Learning curve SHA-256 comparison: Passed.
+
+Clean-clone verification reused the locally installed
+Ollama runtime and Nomic Embed Text model.
+
+Formal GitHub merge and Week 12 closeout pending.
