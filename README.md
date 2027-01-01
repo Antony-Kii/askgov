@@ -226,3 +226,59 @@ The expanded records are not statistically independent.
 Retrieval and classification are evaluated separately.
 These results do not establish end-to-end LLM answer
 accuracy, production readiness, or authorization.
+
+## Week 12 — Transformers, Tokenization and Embeddings
+
+### Implemented Capabilities
+
+- Byte Pair Encoding (BPE) tokenizer.
+- Scaled dot-product self-attention and causal masking.
+- Next-character prediction with training and validation.
+- Learning curve visualization.
+- Local embedding generation using Ollama.
+- Dense semantic policy and database schema retrieval.
+- Comparative BM25 and dense retrieval evaluation.
+- Reproducible Lab B Jupyter Notebook.
+- Encrypted Jupyter kernel communication using CurveZMQ.
+
+### Retrieval Performance
+
+| Metric | BM25 | Dense Retrieval |
+|---|---:|---:|
+| Recall@1 | 91.7% (55/60) | 98.3% (59/60) |
+| Recall@5 | 96.7% (58/60) | 100.0% (60/60) |
+
+McNemar p-value: 0.500000.
+
+The observed improvement is not statistically significant.
+
+### Local Model Requirements
+
+- Ollama
+- nomic-embed-text:v1.5
+- 768-dimensional embeddings
+
+Download the embedding model:
+
+    ollama pull nomic-embed-text:v1.5
+
+### Reproduction Commands
+
+    python -m pip install -e ".[dev]"
+    python scripts/embed_corpus.py
+    python scripts/demo_dense_retrieval.py
+    python scripts/evaluate_retrieval.py
+    python scripts/build_lab_b_notebook.py
+    make test
+
+Ollama must be running for live embedding and retrieval
+experiments. Mock-based unit tests and Lab B do not
+require Ollama.
+
+### Supporting Documentation
+
+- [Retrieval Evaluation](docs/retrieval_evaluation_week12.md)
+- [Frontier Watch](docs/frontier_watch_week12.md)
+
+All results are based on synthetic development data
+and do not establish production readiness.
